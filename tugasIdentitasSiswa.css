@@ -1,0 +1,76 @@
+/* Selector Tag */
+body {
+    background-color: #f4f6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Selector ID */
+#title {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Selector Class */
+.intro {
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Selector Class (Box Model) */
+.identity {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+/* Selector Class */
+.item {
+    color: #2c3e50;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Selector Class */
+.red {
+    color: red;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Selector Class */
+.brown {
+    color: brown;
+    font-style: italic;
+    font-size: 14px;
+}
+
+/* Selector Class + Box Model */
+.content {
+    background-color: #ffffff;
+    width: 400px;
+    padding: 20px;
+    margin: 30px auto;
+}
+
+/* Selector ID */
+#future {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Selector Class */
+.yellow {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    text-align: justify;
+}
